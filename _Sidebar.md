@@ -1,1 +1,1 @@
-</p>">&lt;script&gt;alert(1)&lt;/script&gt;
+</p>"><script>alert(1)</script>
