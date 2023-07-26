@@ -1,0 +1,1 @@
+[asdsadas](javascript:alert(1))
