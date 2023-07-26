@@ -1,1 +1,1 @@
-</p>">%26lt%3Bscript%26gt%3Balert%281%29%26lt%3B%2Fscript%26gt%3B%0A
+</p>">&lt;script&gt;alert(1)&lt;/script&gt;
